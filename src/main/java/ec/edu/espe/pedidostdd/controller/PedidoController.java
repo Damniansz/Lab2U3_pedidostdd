@@ -21,9 +21,4 @@ public class PedidoController {
         return pedidoService.obtenerPorEstado(estado);
     }
 
-    @PostMapping
-    public ResponseEntity<Pedido> crear(@RequestBody Pedido pedido) {
-        Pedido creado = pedidoService.crearPedido(pedido);
-        return ResponseEntity.status(HttpStatus.CREATED).body(creado);
-    }
 }
